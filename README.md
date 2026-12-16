@@ -1,6 +1,6 @@
 # NexusGuard: A Real-Time End-to-End MLOps Pipeline with Kafka, MLflow, Cassandra, and Jenkins
 
-[![Architecture Diagram](architecture_diagram.png)](architecture_diagram.png)
+[![Architecture Diagram](architecture_diagram.jpeg)](architecture_diagram.jpeg)
 
 ## Overview
 **NexusGuard** is a sophisticated, industrial-grade MLOps platform designed for real-time fraud detection in financial transactions. It bridges the gap between high-velocity streaming data engineering and machine learning lifecycle management. The system is built on a containerized microservices architecture, featuring a robust automated pipeline that handles everything from data ingestion and model training to real-time inference and observability.
